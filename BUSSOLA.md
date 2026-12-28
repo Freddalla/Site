@@ -128,6 +128,8 @@ Conversas diretas feitas, nomes na lista da Manhã, vendas do diário, salvament
 | nov/2026 | O Espelho é **dar sem pedir** | Pedir "que luz você vê em mim?" constrange o outro |
 | nov/2026 | #UmaLuz guardado: só adotamos se surgir sozinho | Corrente soa como WhatsApp, e cinco práticas eram demais para uma pessoa só |
 | nov/2026 | O canal principal da Fase 1 é a conversa direta, e a meta é a Manhã | O perfil começa do zero, e o coração é o encontro |
+| dez/2026 | **Dipa confirmado** (a volta para Travessia foi considerada e descartada). Símbolo Atol mantido. Nome e logo congelados até 30 dias de posts publicados. | Travessia é uma palavra comum e difícil de achar na busca. Trocar de novo antes de publicar era adiar o começo. |
+| dez/2026 | Novo foco: **ação e audiência**. Primeiro passo: criar o Instagram | Sem perfil no ar, não há o que medir nem quem convidar |
 
 ## 9. Perguntas em aberto
 
